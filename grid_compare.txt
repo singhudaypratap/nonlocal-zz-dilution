@@ -1,0 +1,5 @@
+points compared: 600
+gamma_proposed(49) / gamma_proposed(1441) - 1: median 3.02e-04  max 2.14e-03 at ('ibm_like', 'bitflip_psi+', 0.15625, 0.75)
+ideal     werner reduction [%]: 49-grid median 2.86 max 14.93 | dense median 2.99 max 14.99
+ibm_like  werner reduction [%]: 49-grid median 3.52 max 16.39 | dense median 3.64 max 16.42
+noisy_x2  werner reduction [%]: 49-grid median 4.41 max 16.59 | dense median 4.46 max 16.59
