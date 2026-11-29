@@ -39,7 +39,7 @@ python test_core.py && python test_protocol.py
 ## Reproducing
 
 ```bash
-python make_figs.py results                     # Figs. 2 and 3, prints the medians quoted in Sec. VII–VIII
+python make_figs.py results                     # Figs. 2 and 3, prints the medians quoted in Sec. 6–8
 python run_exp5_noisy.py --workers 8 --out results/exp5_noisy.jsonl
 python check_phi_grid.py run --points 1441 --workers 6 --out results/exp5_grid1441.jsonl
 python check_phi_grid.py compare --dense results/exp5_grid1441.jsonl --coarse results/final_table_noisy.csv
