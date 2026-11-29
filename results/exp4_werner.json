@@ -1,0 +1,885 @@
+{
+ "rows": [
+  {
+   "model": "werner",
+   "theta_over_pi": 0.015625,
+   "F": 0.5,
+   "gamma_achievable": 1.1960342806591213,
+   "gamma_ppt": 1.1960342807634639,
+   "gamma_cut": 1.1960342806591213
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.015625,
+   "F": 0.55,
+   "gamma_achievable": 1.1932253714388406,
+   "gamma_ppt": 1.1520490546627962,
+   "gamma_cut": 1.1960342806591213
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.015625,
+   "F": 0.6,
+   "gamma_achievable": 1.181229141915138,
+   "gamma_ppt": 1.1180277869983741,
+   "gamma_cut": 1.1960342806591213
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.015625,
+   "F": 0.65,
+   "gamma_achievable": 1.1514287785152801,
+   "gamma_ppt": 1.0912903189869674,
+   "gamma_cut": 1.1960342806591213
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.015625,
+   "F": 0.7,
+   "gamma_achievable": 1.1267664095818462,
+   "gamma_ppt": 1.0699255254363194,
+   "gamma_cut": 1.1960342806591213
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.015625,
+   "F": 0.75,
+   "gamma_achievable": 1.1055989558137278,
+   "gamma_ppt": 1.0525793654897555,
+   "gamma_cut": 1.1960342806591213
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.015625,
+   "F": 0.8,
+   "gamma_achievable": 1.0867434614138092,
+   "gamma_ppt": 1.0382741135053486,
+   "gamma_cut": 1.1960342806591213
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.015625,
+   "F": 0.85,
+   "gamma_achievable": 1.069215295682234,
+   "gamma_ppt": 1.0263134227274995,
+   "gamma_cut": 1.1960342806591213
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.015625,
+   "F": 0.9,
+   "gamma_achievable": 1.0519471817445276,
+   "gamma_ppt": 1.0161839542648157,
+   "gamma_cut": 1.1960342806591213
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.015625,
+   "F": 0.95,
+   "gamma_achievable": 1.033053155708794,
+   "gamma_ppt": 1.0075073610265914,
+   "gamma_cut": 1.1960342806591213
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.015625,
+   "F": 1.0,
+   "gamma_achievable": 1.0000023798283117,
+   "gamma_ppt": 0.9999999198101527,
+   "gamma_cut": 1.1960342806591213
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.03125,
+   "F": 0.5,
+   "gamma_achievable": 1.3901806440322564,
+   "gamma_ppt": 1.3901924755177768,
+   "gamma_cut": 1.3901806440322564
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.03125,
+   "F": 0.55,
+   "gamma_achievable": 1.378972058482431,
+   "gamma_ppt": 1.3081210096708877,
+   "gamma_cut": 1.3901806440322564
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.03125,
+   "F": 0.6,
+   "gamma_achievable": 1.3516439505769968,
+   "gamma_ppt": 1.2424810228973944,
+   "gamma_cut": 1.3901806440322564
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.03125,
+   "F": 0.65,
+   "gamma_achievable": 1.2933322267876326,
+   "gamma_ppt": 1.1894319694608282,
+   "gamma_cut": 1.3901806440322564
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.03125,
+   "F": 0.7,
+   "gamma_achievable": 1.2444648748218314,
+   "gamma_ppt": 1.1461187494000311,
+   "gamma_cut": 1.3901806440322564
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.03125,
+   "F": 0.75,
+   "gamma_achievable": 1.202205640461068,
+   "gamma_ppt": 1.1103855510451752,
+   "gamma_cut": 1.3901806440322564
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.03125,
+   "F": 0.8,
+   "gamma_achievable": 1.1643957462370969,
+   "gamma_ppt": 1.0805984982961572,
+   "gamma_cut": 1.3901806440322564
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.03125,
+   "F": 0.85,
+   "gamma_achievable": 1.1291679943921942,
+   "gamma_ppt": 1.055512174901046,
+   "gamma_cut": 1.3901806440322564
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.03125,
+   "F": 0.9,
+   "gamma_achievable": 1.0944429798264583,
+   "gamma_ppt": 1.0341776147660766,
+   "gamma_cut": 1.3901806440322564
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.03125,
+   "F": 0.95,
+   "gamma_achievable": 1.0564886702971348,
+   "gamma_ppt": 1.0158615278809104,
+   "gamma_cut": 1.3901806440322564
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.03125,
+   "F": 1.0,
+   "gamma_achievable": 1.0000000000000002,
+   "gamma_ppt": 0.9999999121806004,
+   "gamma_cut": 1.3901806440322564
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.046875,
+   "F": 0.5,
+   "gamma_achievable": 1.5805693545089248,
+   "gamma_ppt": 1.580569267498784,
+   "gamma_cut": 1.5805693545089246
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.046875,
+   "F": 0.55,
+   "gamma_achievable": 1.555451218995074,
+   "gamma_ppt": 1.4635955120551385,
+   "gamma_cut": 1.5805693545089246
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.046875,
+   "F": 0.6,
+   "gamma_achievable": 1.509603238219953,
+   "gamma_ppt": 1.3683929406832847,
+   "gamma_cut": 1.5805693545089246
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.046875,
+   "F": 0.65,
+   "gamma_achievable": 1.4243437370378786,
+   "gamma_ppt": 1.2901516484426034,
+   "gamma_cut": 1.5805693545089246
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.046875,
+   "F": 0.7,
+   "gamma_achievable": 1.3519618951591688,
+   "gamma_ppt": 1.2252877135520839,
+   "gamma_cut": 1.5805693545089246
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.046875,
+   "F": 0.75,
+   "gamma_achievable": 1.2888896787582806,
+   "gamma_ppt": 1.1710722494778685,
+   "gamma_cut": 1.5805693545089246
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.046875,
+   "F": 0.8,
+   "gamma_achievable": 1.2322090205179579,
+   "gamma_ppt": 1.1253977215857225,
+   "gamma_cut": 1.5805693545089246
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.046875,
+   "F": 0.85,
+   "gamma_achievable": 1.1792807188678238,
+   "gamma_ppt": 1.0866172481085676,
+   "gamma_cut": 1.5805693545089246
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.046875,
+   "F": 0.9,
+   "gamma_achievable": 1.127078136479696,
+   "gamma_ppt": 1.0534382490650693,
+   "gamma_cut": 1.5805693545089246
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.046875,
+   "F": 0.95,
+   "gamma_achievable": 1.0700808469483805,
+   "gamma_ppt": 1.0248351169271381,
+   "gamma_cut": 1.5805693545089246
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.046875,
+   "F": 1.0,
+   "gamma_achievable": 1.0000023798283117,
+   "gamma_ppt": 0.9999999810373371,
+   "gamma_cut": 1.5805693545089246
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.0625,
+   "F": 0.5,
+   "gamma_achievable": 1.7653668647301792,
+   "gamma_ppt": 1.7653661930808464,
+   "gamma_cut": 1.7653668647301797
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.0625,
+   "F": 0.55,
+   "gamma_achievable": 1.7209632621877102,
+   "gamma_ppt": 1.6157170471151336,
+   "gamma_cut": 1.7653668647301797
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.0625,
+   "F": 0.6,
+   "gamma_achievable": 1.6535857705546737,
+   "gamma_ppt": 1.492707421712943,
+   "gamma_cut": 1.7653668647301797
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.0625,
+   "F": 0.65,
+   "gamma_achievable": 1.5432015968041315,
+   "gamma_ppt": 1.39054523588184,
+   "gamma_cut": 1.7653668647301797
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.0625,
+   "F": 0.7,
+   "gamma_achievable": 1.448222215524161,
+   "gamma_ppt": 1.304952303847573,
+   "gamma_cut": 1.7653668647301797
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.0625,
+   "F": 0.75,
+   "gamma_achievable": 1.3648162560302475,
+   "gamma_ppt": 1.2326898941333915,
+   "gamma_cut": 1.7653668647301797
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.0625,
+   "F": 0.8,
+   "gamma_achievable": 1.2895302053545608,
+   "gamma_ppt": 1.171256663399947,
+   "gamma_cut": 1.7653668647301797
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.0625,
+   "F": 0.85,
+   "gamma_achievable": 1.2190708561780208,
+   "gamma_ppt": 1.1186856231649374,
+   "gamma_cut": 1.7653668647301797
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.0625,
+   "F": 0.9,
+   "gamma_achievable": 1.14953835730548,
+   "gamma_ppt": 1.0734133964829566,
+   "gamma_cut": 1.7653668647301797
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.0625,
+   "F": 0.95,
+   "gamma_achievable": 1.074450980898674,
+   "gamma_ppt": 1.0341896250781426,
+   "gamma_cut": 1.7653668647301797
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.0625,
+   "F": 1.0,
+   "gamma_achievable": 1.0,
+   "gamma_ppt": 1.0000000878679052,
+   "gamma_cut": 1.7653668647301797
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.09375,
+   "F": 0.5,
+   "gamma_achievable": 2.1111404660392044,
+   "gamma_ppt": 2.111144673131461,
+   "gamma_cut": 2.1111404660392044
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.09375,
+   "F": 0.55,
+   "gamma_achievable": 2.01283108094832,
+   "gamma_ppt": 1.901861707576189,
+   "gamma_cut": 2.1111404660392044
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.09375,
+   "F": 0.6,
+   "gamma_achievable": 1.8942220051222123,
+   "gamma_ppt": 1.7281582549421683,
+   "gamma_cut": 2.1111404660392044
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.09375,
+   "F": 0.65,
+   "gamma_achievable": 1.7400057702881202,
+   "gamma_ppt": 1.582248190067194,
+   "gamma_cut": 2.1111404660392044
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.09375,
+   "F": 0.7,
+   "gamma_achievable": 1.6034417417722322,
+   "gamma_ppt": 1.4584661549160343,
+   "gamma_cut": 2.1111404660392044
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.09375,
+   "F": 0.75,
+   "gamma_achievable": 1.4815828119443,
+   "gamma_ppt": 1.3525818758754156,
+   "gamma_cut": 2.1111404660392044
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.09375,
+   "F": 0.8,
+   "gamma_achievable": 1.3705945302647218,
+   "gamma_ppt": 1.26136589482911,
+   "gamma_cut": 2.1111404660392044
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.09375,
+   "F": 0.85,
+   "gamma_achievable": 1.266253824737763,
+   "gamma_ppt": 1.1823048872517314,
+   "gamma_cut": 2.1111404660392044
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.09375,
+   "F": 0.9,
+   "gamma_achievable": 1.168749360238094,
+   "gamma_ppt": 1.1134105396157428,
+   "gamma_cut": 2.1111404660392044
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.09375,
+   "F": 0.95,
+   "gamma_achievable": 1.0804702086559514,
+   "gamma_ppt": 1.0530774558164895,
+   "gamma_cut": 2.1111404660392044
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.09375,
+   "F": 1.0,
+   "gamma_achievable": 0.9999999999999998,
+   "gamma_ppt": 0.9999997831461159,
+   "gamma_cut": 2.1111404660392044
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.125,
+   "F": 0.5,
+   "gamma_achievable": 2.4142135623730945,
+   "gamma_ppt": 2.4142121875561404,
+   "gamma_cut": 2.414213562373095
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.125,
+   "F": 0.55,
+   "gamma_achievable": 2.2433591981706495,
+   "gamma_ppt": 2.153147903228696,
+   "gamma_cut": 2.414213562373095
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.125,
+   "F": 0.6,
+   "gamma_achievable": 2.0643051387355373,
+   "gamma_ppt": 1.9356492414191675,
+   "gamma_cut": 2.414213562373095
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.125,
+   "F": 0.65,
+   "gamma_achievable": 1.8761816732216618,
+   "gamma_ppt": 1.7520338778787239,
+   "gamma_cut": 2.414213562373095
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.125,
+   "F": 0.7,
+   "gamma_achievable": 1.7041584542204444,
+   "gamma_ppt": 1.5953047644500304,
+   "gamma_cut": 2.414213562373095
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.125,
+   "F": 0.75,
+   "gamma_achievable": 1.5491698759623693,
+   "gamma_ppt": 1.460271336854764,
+   "gamma_cut": 2.414213562373095
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.125,
+   "F": 0.8,
+   "gamma_achievable": 1.4126721196260943,
+   "gamma_ppt": 1.3430136429638169,
+   "gamma_cut": 2.414213562373095
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.125,
+   "F": 0.85,
+   "gamma_achievable": 1.2919032951446034,
+   "gamma_ppt": 1.2405021434202432,
+   "gamma_cut": 2.414213562373095
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.125,
+   "F": 0.9,
+   "gamma_achievable": 1.1842151338249294,
+   "gamma_ppt": 1.1503627340373508,
+   "gamma_cut": 2.414213562373095
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.125,
+   "F": 0.95,
+   "gamma_achievable": 1.0874807416844623,
+   "gamma_ppt": 1.070705634596148,
+   "gamma_cut": 2.414213562373095
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.125,
+   "F": 1.0,
+   "gamma_achievable": 1.0,
+   "gamma_ppt": 0.9999998978944932,
+   "gamma_cut": 2.414213562373095
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.15625,
+   "F": 0.5,
+   "gamma_achievable": 2.6629392246050902,
+   "gamma_ppt": 2.6629377302496815,
+   "gamma_cut": 2.6629392246050907
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.15625,
+   "F": 0.55,
+   "gamma_achievable": 2.4133139203163987,
+   "gamma_ppt": 2.3590921348821277,
+   "gamma_cut": 2.6629392246050907
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.15625,
+   "F": 0.6,
+   "gamma_achievable": 2.178013679981707,
+   "gamma_ppt": 2.1056577381103327,
+   "gamma_cut": 2.6629392246050907
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.15625,
+   "F": 0.65,
+   "gamma_achievable": 1.959482241875572,
+   "gamma_ppt": 1.8912636140734476,
+   "gamma_cut": 2.6629392246050907
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.15625,
+   "F": 0.7,
+   "gamma_achievable": 1.7642760399900166,
+   "gamma_ppt": 1.7077276578382308,
+   "gamma_cut": 2.6629392246050907
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.15625,
+   "F": 0.75,
+   "gamma_achievable": 1.5950403610477202,
+   "gamma_ppt": 1.5490112926700776,
+   "gamma_cut": 2.6629392246050907
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.15625,
+   "F": 0.8,
+   "gamma_achievable": 1.447048724202409,
+   "gamma_ppt": 1.4105667171453802,
+   "gamma_cut": 2.6629392246050907
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.15625,
+   "F": 0.85,
+   "gamma_achievable": 1.3159560046918926,
+   "gamma_ppt": 1.288899901208333,
+   "gamma_cut": 2.6629392246050907
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.15625,
+   "F": 0.9,
+   "gamma_achievable": 1.199099146165551,
+   "gamma_ppt": 1.1812858491962688,
+   "gamma_cut": 2.6629392246050907
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.15625,
+   "F": 0.95,
+   "gamma_achievable": 1.0943743292690462,
+   "gamma_ppt": 1.0855612327227375,
+   "gamma_cut": 2.6629392246050907
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.15625,
+   "F": 1.0,
+   "gamma_achievable": 1.0000000000000002,
+   "gamma_ppt": 0.999999306828304,
+   "gamma_cut": 2.6629392246050907
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.1875,
+   "F": 0.5,
+   "gamma_achievable": 2.847759065022573,
+   "gamma_ppt": 2.8477591132208953,
+   "gamma_cut": 2.8477590650225735
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.1875,
+   "F": 0.55,
+   "gamma_achievable": 2.547026903928309,
+   "gamma_ppt": 2.511601189338539,
+   "gamma_cut": 2.8477590650225735
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.1875,
+   "F": 0.6,
+   "gamma_achievable": 2.26635132166555,
+   "gamma_ppt": 2.231226507314843,
+   "gamma_cut": 2.8477590650225735
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.1875,
+   "F": 0.65,
+   "gamma_achievable": 2.022956421612331,
+   "gamma_ppt": 1.9939075839752634,
+   "gamma_cut": 2.8477590650225735
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.1875,
+   "F": 0.7,
+   "gamma_achievable": 1.8143093910043908,
+   "gamma_ppt": 1.7905130985584177,
+   "gamma_cut": 2.8477590650225735
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.1875,
+   "F": 0.75,
+   "gamma_achievable": 1.6334552049288589,
+   "gamma_ppt": 1.6143276548215204,
+   "gamma_cut": 2.8477590650225735
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.1875,
+   "F": 0.8,
+   "gamma_achievable": 1.4751774017409711,
+   "gamma_ppt": 1.4603048039487578,
+   "gamma_cut": 2.8477590650225735
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.1875,
+   "F": 0.85,
+   "gamma_achievable": 1.3354859139086819,
+   "gamma_ppt": 1.3245733402031383,
+   "gamma_cut": 2.8477590650225735
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.1875,
+   "F": 0.9,
+   "gamma_achievable": 1.2112775726856335,
+   "gamma_ppt": 1.2041222249387529,
+   "gamma_cut": 2.8477590650225735
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.1875,
+   "F": 0.95,
+   "gamma_achievable": 1.100102330194723,
+   "gamma_ppt": 1.0965652370823233,
+   "gamma_cut": 2.8477590650225735
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.1875,
+   "F": 1.0,
+   "gamma_achievable": 1.0,
+   "gamma_ppt": 0.999999967969963,
+   "gamma_cut": 2.8477590650225735
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.21875,
+   "F": 0.5,
+   "gamma_achievable": 2.961570560806461,
+   "gamma_ppt": 2.9615705641677232,
+   "gamma_cut": 2.961570560806461
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.21875,
+   "F": 0.55,
+   "gamma_achievable": 2.615445043861504,
+   "gamma_ppt": 2.605026864156994,
+   "gamma_cut": 2.961570560806461
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.21875,
+   "F": 0.6,
+   "gamma_achievable": 2.3162970548935444,
+   "gamma_ppt": 2.307801529391741,
+   "gamma_cut": 2.961570560806461
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.21875,
+   "F": 0.65,
+   "gamma_achievable": 2.0631727343225155,
+   "gamma_ppt": 2.056251528880074,
+   "gamma_cut": 2.961570560806461
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.21875,
+   "F": 0.7,
+   "gamma_achievable": 1.8462054842432951,
+   "gamma_ppt": 1.8406170303933138,
+   "gamma_cut": 2.961570560806461
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.21875,
+   "F": 0.75,
+   "gamma_achievable": 1.6581678098430346,
+   "gamma_ppt": 1.6537365828336001,
+   "gamma_cut": 2.961570560806461
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.21875,
+   "F": 0.8,
+   "gamma_achievable": 1.4936303707692096,
+   "gamma_ppt": 1.4902285829022526,
+   "gamma_cut": 2.961570560806461
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.21875,
+   "F": 0.85,
+   "gamma_achievable": 1.3484509529027229,
+   "gamma_ppt": 1.3459860695768127,
+   "gamma_cut": 2.961570560806461
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.21875,
+   "F": 0.9,
+   "gamma_achievable": 1.2193969586941655,
+   "gamma_ppt": 1.2177990092649666,
+   "gamma_cut": 2.961570560806461
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.21875,
+   "F": 0.95,
+   "gamma_achievable": 1.103928531326496,
+   "gamma_ppt": 1.1031464892039582,
+   "gamma_cut": 2.961570560806461
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.21875,
+   "F": 1.0,
+   "gamma_achievable": 1.0,
+   "gamma_ppt": 0.9999999991556792,
+   "gamma_cut": 2.961570560806461
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.25,
+   "F": 0.5,
+   "gamma_achievable": 2.9999999999999996,
+   "gamma_ppt": 2.9999999970954976,
+   "gamma_cut": 3.0
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.25,
+   "F": 0.55,
+   "gamma_achievable": 2.6363636363636362,
+   "gamma_ppt": 2.6363636359926166,
+   "gamma_cut": 3.0
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.25,
+   "F": 0.6,
+   "gamma_achievable": 2.3333333333333335,
+   "gamma_ppt": 2.3333338349722608,
+   "gamma_cut": 3.0
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.25,
+   "F": 0.65,
+   "gamma_achievable": 2.0769230769230775,
+   "gamma_ppt": 2.076921575986036,
+   "gamma_cut": 3.0
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.25,
+   "F": 0.7,
+   "gamma_achievable": 1.8571428571428577,
+   "gamma_ppt": 1.8571428356340527,
+   "gamma_cut": 3.0
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.25,
+   "F": 0.75,
+   "gamma_achievable": 1.6666666666666667,
+   "gamma_ppt": 1.6666666750603496,
+   "gamma_cut": 3.0
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.25,
+   "F": 0.8,
+   "gamma_achievable": 1.5,
+   "gamma_ppt": 1.5000042425814744,
+   "gamma_cut": 3.0
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.25,
+   "F": 0.85,
+   "gamma_achievable": 1.3529411764705883,
+   "gamma_ppt": 1.35294869966442,
+   "gamma_cut": 3.0
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.25,
+   "F": 0.9,
+   "gamma_achievable": 1.2222222222222223,
+   "gamma_ppt": 1.2222216863933089,
+   "gamma_cut": 3.0
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.25,
+   "F": 0.95,
+   "gamma_achievable": 1.1052631578947372,
+   "gamma_ppt": 1.1052631442896301,
+   "gamma_cut": 3.0
+  },
+  {
+   "model": "werner",
+   "theta_over_pi": 0.25,
+   "F": 1.0,
+   "gamma_achievable": 1.0000000000000004,
+   "gamma_ppt": 1.0000000000588603,
+   "gamma_cut": 3.0
+  }
+ ],
+ "phi_grid": "1441 points in [-pi/2, pi/2]"
+}
