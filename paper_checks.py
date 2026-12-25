@@ -28,7 +28,17 @@ for _ in range(300):
     F = rng.uniform(.52, .999); th = rng.uniform(0, np.pi / 4); g = bitflip(th, F)
     T = R.T_vec(.5 * np.arctan2(np.sin(2 * th) / (2 * F - 1), np.cos(2 * th)), (F, 0, 1 - F, 0))
     assert np.abs((1 + g) / 2 * T - (g - 1) / 2 * R.act_P(T) - R.U_vec(th)).max() < 1e-10
-print("Proposition 2, Theorem 3, Theorem 4: OK")
+    # Proposition 5: angles above the range of Theorem 3
+    e = rng.dirichlet([1, 1, 1]) * rng.uniform(.005, .45); w10, q = e[0], e[1] + e[2]; F = 1 - q - w10; lam = F - w10; w = (F, q / 2, w10, q / 2)
+    th = rng.uniform(np.arctan(lam * np.sqrt(q) / (1 - q)), min(np.arctan(lam / (1 - q)), np.pi / 4))
+    g = 2 * np.cos(th) ** 2 / (1 - q) + 2 * (1 - q) * np.sin(th) ** 2 / lam ** 2 - 1
+    assert abs(cost(np.arctan((1 - q) * np.tan(th) / lam)) - g) < 1e-10 and all(cost(p) >= g - 1e-10 for p in rng.uniform(-np.pi / 2, np.pi / 2, 50))
+print("Proposition 2, Theorem 3, Theorem 4, Proposition 5: OK")
+joint = lambda n, T: (2 * (1 + np.sin(2 * T / n)) ** n - 1) ** 2      # optimal joint cut, Schmitt et al., Quantum 9, 1634 (2025)
+print("joint cut, total angle 1:", [round(joint(n, 1)) for n in (10, 50)], "limit", round((2 * np.exp(2) - 1) ** 2))
+C = load("ppt_certificates.jsonl")
+print(f"PPT certificates, {len(C)} points: largest primal-dual difference {(C.primal - C.dual).abs().max():.1e}")
+V = pd.read_csv(f"{src}/grid_convergence.csv"); print(f"angle grid: 1441 versus 5761 angles differ by at most {(V.n1441 - V.n5761).max():.1e}")
 
 # --- ideal operations and PPT bound ----------------------------------------------------------------------------
 I = pd.read_csv(f"{src}/final_table_ideal.csv").drop(columns="gamma_ppt")

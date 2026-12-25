@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the accompanying paper."
-title: "Rotation dilution: non-local ZZ rotations over a noisy Bell pair (code and data)"
+title: "Implementing weak non-local ZZ rotations with a noisy Bell pair (code and data)"
 authors:
   - family-names: Singh
     given-names: Uday Pratap

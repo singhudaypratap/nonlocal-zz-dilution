@@ -1,6 +1,6 @@
-# Rotation dilution: non-local ZZ rotations over a noisy Bell pair
+# Implementing weak non-local ZZ rotations with a noisy Bell pair
 
-Code and data for the paper *Rotation dilution: non-local ZZ rotations over a noisy Bell pair*.
+Code and data for the paper *Implementing weak non-local ZZ rotations with a noisy Bell pair*.
 
 The paper studies quasi-probability (QPD) implementations of U(θ) = exp(−iθ Z⊗Z) between two processors that share
 one noisy Bell-diagonal pair and can use local operations and classical communication. It gives a PPT lower bound
@@ -18,8 +18,9 @@ values were up to 0.9 % too high to be a valid lower bound. The paper now uses `
 
 | file | what it does |
 |---|---|
-| `paper_checks.py` | checks Proposition 2 and Theorems 3 and 4, prints the statistics quoted in the paper, redraws the data figures |
+| `paper_checks.py` | checks Propositions 2 and 5 and Theorems 3 and 4, prints the statistics quoted in the paper, redraws the data figures |
 | `ppt_reduced.py`, `run_ppt_signed.py` | PPT lower bound, symmetry-reduced SDP, and the 440-point grid (`results/ppt_signed_440.jsonl`) |
+| `ppt_certified.py`, `run_ppt_certificates.py` | the same program with primal and dual objectives and residuals (`results/ppt_certificates.jsonl`) |
 | `reduced_lp.py` | linear program over the protocol family in the 6-dimensional algebra |
 | `protocol_noisy.py` | the same with depolarizing two-qubit gates (p2) and readout flips (pm) |
 | `run_exp4_reduced.py` | family optimum with 1441 teleported angles, four pair models |
@@ -29,7 +30,8 @@ values were up to 0.9 % too high to be a valid lower bound. The paper now uses `
 | `test_*.py` | regression and sanity tests |
 
 New tables in `results/`: `small_angle_exponents.csv` (Fig. 2b), `bias_exponents_F0.90.csv` (Fig. 2c),
-`single_error_family.csv` (pairs with one error type, all orientations), `noisy_fixed_angle.csv` (fixed total angle with local noise).
+`single_error_family.csv` (pairs with one error type, all orientations), `noisy_fixed_angle.csv` (fixed total angle with local noise),
+`grid_convergence.csv` (361 to 5761 teleported angles), `slope_stability.csv` (small-angle slopes at several angles).
 
 ## Setup
 
