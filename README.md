@@ -46,13 +46,20 @@ python test_core.py && python test_protocol.py
 
 ## Reproducing
 
-```bash
-python paper_checks.py results
-python run_ppt_signed.py results/ppt_signed_440.jsonl 2     # resumes; delete the file to recompute all points
-python check_phi_grid.py run --points 1441 --workers 6 --out results/exp5_grid1441.jsonl
-```
+Release v1.0 corresponds to the submitted manuscript. All commands below were run from a fresh clone with the pinned
+package versions (Python 3.13, two CPU cores). No GPU is needed.
 
-All runs use the CPU only. The 1441-angle noisy grid needs about 3 GB per worker.
+| command | checks | time |
+|---|---|---|
+| `python paper_checks.py results` | Propositions 2 and 5, Theorems 3 and 4, statistics quoted in the text, data figures | 10 s |
+| `python independent_check.py` | Tables 1 and 2 and the PPT bound with a second implementation | 20 s |
+| `python joint_cut_check.py` | joint cut with one ancilla per processor, with and without readout errors | 1 s |
+| `python noisy_grid_check.py out.csv` | noisy optimum with up to 5761 angles, readout-corrected joint cut | 3 min |
+| `python run_ppt_certificates.py out.jsonl 2` | SDP with primal and dual objectives, 180 points | 10 min |
+| `python run_ppt_signed.py out.jsonl 2` | PPT bound, all 440 points | 30 min |
+| `python check_phi_grid.py run --points 1441 --workers 6 --out out.jsonl` | full noisy grid; about 3 GB of memory per worker | hours |
+
+The two SDP grids and the full noisy grid were not repeated for the clean-clone test. Two of their points were.
 
 ## License
 
