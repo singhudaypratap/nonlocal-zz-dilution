@@ -46,7 +46,7 @@ python test_core.py && python test_protocol.py
 
 ## Reproducing
 
-Release v1.0 corresponds to the submitted manuscript. All commands below were run from a fresh clone with the pinned
+The manuscript cites the commit of this repository that corresponds to it. All commands below were run from a fresh clone with the pinned
 package versions (Python 3.13, two CPU cores). No GPU is needed.
 
 | command | checks | time |
