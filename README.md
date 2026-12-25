@@ -12,7 +12,7 @@ simulation study with noisy local gates and readout. All results are numerical s
 The first version of the bound (`noisy_cut.py`, `results/exp2_ppt_sdp_440.jsonl`) required each of the two signed maps to be
 proportional to a trace-preserving map. That excludes protocols that attach a sign to a measurement outcome, so the
 values were up to 0.9 % too high to be a valid lower bound. The paper now uses `ppt_reduced.py` and
-`results/ppt_signed_440.jsonl`. The column `gamma_ppt` of `final_table_ideal.csv` holds the old values and is not used.
+`results/ppt_signed_440.jsonl`. The column `gamma_ppt` of `final_table_ideal.csv` now holds the corrected values.
 
 ## Layout
 
@@ -21,6 +21,7 @@ values were up to 0.9 % too high to be a valid lower bound. The paper now uses `
 | `paper_checks.py` | checks Propositions 2 and 5 and Theorems 3 and 4, prints the statistics quoted in the paper, redraws the data figures |
 | `ppt_reduced.py`, `run_ppt_signed.py` | PPT lower bound, symmetry-reduced SDP, and the 440-point grid (`results/ppt_signed_440.jsonl`) |
 | `ppt_certified.py`, `run_ppt_certificates.py` | the same program with primal and dual objectives and residuals (`results/ppt_certificates.jsonl`) |
+| `noisy_grid_check.py` | noisy cases of Sec. 7 with 361, 1441 and 5761 angles, and the joint cut with readout errors (`results/noisy_grid_convergence.csv`) |
 | `reduced_lp.py` | linear program over the protocol family in the 6-dimensional algebra |
 | `protocol_noisy.py` | the same with depolarizing two-qubit gates (p2) and readout flips (pm) |
 | `run_exp4_reduced.py` | family optimum with 1441 teleported angles, four pair models |
