@@ -22,6 +22,8 @@ values were up to 0.9 % too high to be a valid lower bound. The paper now uses `
 | `ppt_reduced.py`, `run_ppt_signed.py` | PPT lower bound, symmetry-reduced SDP, and the 440-point grid (`results/ppt_signed_440.jsonl`) |
 | `ppt_certified.py`, `run_ppt_certificates.py` | the same program with primal and dual objectives and residuals (`results/ppt_certificates.jsonl`) |
 | `noisy_grid_check.py` | noisy cases of Sec. 7 with 361, 1441 and 5761 angles, and the joint cut with readout errors (`results/noisy_grid_convergence.csv`) |
+| `independent_check.py` | second implementation, written from the equations only; output in `results/independent_check.txt` |
+| `joint_cut_check.py` | joint cut with one ancilla per processor, checked by simulation |
 | `reduced_lp.py` | linear program over the protocol family in the 6-dimensional algebra |
 | `protocol_noisy.py` | the same with depolarizing two-qubit gates (p2) and readout flips (pm) |
 | `run_exp4_reduced.py` | family optimum with 1441 teleported angles, four pair models |

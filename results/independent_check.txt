@@ -1,0 +1,26 @@
+TABLE 2: theta/pi F fam dil(or in range?) mix cut 2/F-1
+0.03125 0.8 1.1644 1.1751 1.3677 1.3902 1.5000
+0.046875 0.75 1.2889 1.3125 1.5161 1.5806 1.6667
+0.0625 0.7 1.4482 1.4944 1.6913 1.7654 1.8571
+0.0625 0.85 1.2191 1.2264 1.3073 1.7654 1.3529
+0.125 0.7 1.7042 --- 1.8536 2.4142 1.8571
+0.25 0.75 1.6667 --- 1.6667 3.0000 1.6667
+TABLE 1
+0.8 10 cut 805.4 joint 126.5 mix 533.3 repair 3.33e+03 dil 26.4403 pairs 3.5692 bf 1.9702
+0.8 50 cut 2195.4 joint 174.4 mix 2195 repair 4.07e+17 dil 45.9782 pairs 4.0724 bf 1.1525
+0.8 inf cut 2981.0 joint 189.8 dil 53.7013 pairs 4.2324
+0.9 10 cut 805.4 joint 126.5 mix 23.6 repair 55.3 dil 6.5395 pairs 4.3107 bf 1.2456
+0.9 50 cut 2195.4 joint 174.4 mix 2195 repair 5.19e+08 dil 9.7439 pairs 4.6582 bf 1.0460
+0.9 inf cut 2981.0 joint 189.8 dil 10.8414 pairs 4.7667
+0.95 10 cut 805.4 joint 126.5 mix 4.897 repair 7.4 dil 3.0761 pairs 5.6946 bf 1.0965
+0.95 50 cut 2195.4 joint 174.4 mix 1019 repair 2.22e+04 dil 4.3649 pairs 5.9738 bf 1.0189
+0.95 inf cut 2981.0 joint 189.8 dil 4.7823 pairs 6.0641
+block sizes [4, 4, 4, 4, 8, 8, 8, 8, 16]
+PPT bound
+werner theta/pi=0.03125 F=0.80 gamma_PPT=1.079616 optimal 
+werner theta/pi=0.04688 F=0.75 gamma_PPT=1.166886 optimal_inaccurate 
+werner theta/pi=0.06250 F=0.70 gamma_PPT=1.294781 optimal_inaccurate 
+werner theta/pi=0.06250 F=0.85 gamma_PPT=1.114021 optimal 
+werner theta/pi=0.12500 F=0.70 gamma_PPT=1.582724 optimal 
+werner theta/pi=0.25000 F=0.75 gamma_PPT=1.666667 optimal 
+bit flip theta/pi=0.03125 F=0.90 gamma_PPT=1.010648 optimal_inaccurate closed form 1.010648
